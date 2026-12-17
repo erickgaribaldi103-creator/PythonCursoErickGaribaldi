@@ -1,0 +1,7 @@
+services:
+  pruebas:
+    build:
+      context: ..
+      dockerfile: sesion5/Dockerfile
+    environment:
+      PYTHONUNBUFFERED: "1"

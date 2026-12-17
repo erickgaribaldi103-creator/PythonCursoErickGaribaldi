@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AXITY | Cotizador de papelería</title>
+<link rel="stylesheet" href="styles.css">
+<script src="calculadora.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><span>Academia AXITY</span><h1>Cotizador de papelería</h1></header>
+<main>
+<section class="formulario">
+<h2>Calcula una compra</h2>
+<form id="cotizador">
+<label for="producto">Producto</label>
+<select id="producto"><option value="50">Cuaderno — $50.00</option><option value="15">Bolígrafo — $15.00</option><option value="350">Mochila — $350.00</option></select>
+<label for="cantidad">Cantidad</label>
+<input id="cantidad" type="number" min="1" max="100" value="2" required step="1">
+<button type="submit">Calcular total</button>
+</form>
+</section>
+<section class="resultado" aria-live="polite"><h2>Resumen de compra</h2><dl><div><dt>Subtotal</dt><dd id="subtotal">—</dd></div><div><dt>IVA (16%)</dt><dd id="impuesto">—</dd></div><div class="total"><dt>Total</dt><dd id="total">—</dd></div></dl><p id="mensaje"></p></section>
+</main>
+<footer>Práctica de Erick Garibaldi</footer>
+</body>
+</html>
